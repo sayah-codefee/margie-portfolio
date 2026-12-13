@@ -1,0 +1,156 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #170D1C;
+    color: #F5EAF3;
+    font-family: Arial, sans-serif;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    background: #30152F;
+    border: 1px solid #542447;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-card h2,
+.dashboard-header h2 {
+    font-weight: bold;
+}
+
+.login-card h2 span,
+.dashboard-header span {
+    color: #E6A4D1;
+}
+
+.login-card > p {
+    color: #C5B3C5;
+    margin-bottom: 30px;
+}
+
+.form-control {
+    background: #241329;
+    border: 1px solid #75436F;
+    color: white;
+    padding: 12px;
+}
+
+.form-control:focus {
+    background: #241329;
+    color: white;
+    border-color: #E6A4D1;
+    box-shadow: none;
+}
+
+.admin-btn {
+    background: #8D477D;
+    color: white;
+    padding: 12px;
+    border: none;
+}
+
+.admin-btn:hover {
+    background: #A95B98;
+    color: white;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #E6A4D1;
+    text-decoration: none;
+}
+
+.dashboard-header p,
+.feedback-header p {
+    color: #B9A8B9;
+}
+
+.dashboard-card {
+    background: #30152F;
+    border: 1px solid #542447;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+.dashboard-card i {
+    font-size: 28px;
+    color: #E6A4D1;
+}
+
+.dashboard-card p {
+    margin: 15px 0 5px;
+    color: #C5B3C5;
+}
+
+.dashboard-card h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.dashboard-card small {
+    color: #A995A9;
+}
+
+.admin-feedback-card {
+    background: #30152F;
+    border: 1px solid #542447;
+    border-radius: 15px;
+    padding: 22px;
+    height: 100%;
+}
+
+.admin-feedback-card h5 {
+    color: #FFFFFF;
+}
+
+.admin-stars {
+    color: #FFC107;
+    font-size: 20px;
+}
+
+.admin-comment {
+    color: #D0C4D0;
+    overflow-wrap: anywhere;
+}
+
+.admin-date {
+    color: #A995A9;
+    font-size: 12px;
+}
+
+.delete-btn {
+    background: #A83D61;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+.delete-btn:hover {
+    background: #C04A72;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 576px) {
+    .login-card {
+        padding: 28px;
+    }
+}

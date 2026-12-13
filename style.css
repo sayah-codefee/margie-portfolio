@@ -1,0 +1,347 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #170D1C;
+    color: #F5EAF3;
+    line-height: 1.8;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    background-color: #241329;
+    padding: 15px 0;
+    border-bottom: 1px solid #542447;
+}
+
+.navbar-brand {
+    color: #E6A4D1 !important;
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #F5EAF3 !important;
+    margin-left: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #D99BCB !important;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 130px 0 70px;
+    background-color: #170D1C;
+}
+
+.home-section .badge {
+    background-color: #542447;
+    color: #F4C5E4;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.home-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 58px);
+    color: #FFFFFF;
+    line-height: 1.3;
+}
+
+.home-section h1 span {
+    color: #D99BCB;
+}
+
+.home-section h4 {
+    color: #B98ACB;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+}
+
+.home-section p {
+    color: #D9C8DA;
+    font-size: 16px;
+    max-width: 570px;
+}
+
+.profile-container {
+    width: 290px;
+    height: 290px;
+    padding: 9px;
+    border: 2px solid #A65B91;
+    border-radius: 50%;
+    background-color: #30152F;
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.main-btn {
+    background-color: #8D477D;
+    color: #FFFFFF;
+    padding: 12px 27px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: 1px solid #8D477D;
+}
+
+.main-btn:hover {
+    background-color: #C58AB8;
+    color: #170D1C;
+    border-color: #C58AB8;
+}
+
+/* =========================
+   SECTION SETTINGS
+========================= */
+
+.section-padding {
+    padding: 95px 0;
+    scroll-margin-top: 75px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.section-title span {
+    color: #D99BCB;
+}
+
+.section-subtitle {
+    color: #B98ACB;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.custom-card {
+    background-color: #30152F;
+    color: #F5EAF3;
+    border: 1px solid #542447 !important;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.custom-card:hover {
+    border-color: #A65B91 !important;
+    transform: translateY(-4px);
+}
+
+.custom-card h4,
+.custom-card h5 {
+    color: #E6A4D1;
+    font-weight: 700;
+}
+
+.custom-card h6 {
+    color: #D5A4CC;
+    font-weight: 600;
+}
+
+.custom-card p,
+.about-box p {
+    color: #E0D0E0;
+    font-size: 15px;
+}
+
+.custom-card strong {
+    color: #E6A4D1;
+}
+
+.custom-card hr {
+    border-color: #8D477D;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-box {
+    background-color: #30152F;
+    padding: 35px;
+    border: 1px solid #542447;
+    border-radius: 12px;
+}
+
+.about-box h4 {
+    color: #E6A4D1;
+}
+
+/* =========================
+   EDUCATION
+========================= */
+
+.card-icon {
+    font-size: 35px;
+    color: #D99BCB;
+}
+
+.achievement-list {
+    padding-left: 20px;
+    color: #E0D0E0;
+}
+
+.achievement-list li {
+    margin-bottom: 7px;
+}
+
+/* =========================
+   HOBBIES
+========================= */
+
+.info-card {
+    background-color: #30152F;
+    border: 1px solid #542447;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #E6A4D1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-link:hover {
+    color: #FFFFFF;
+}
+
+.contact-link i {
+    font-size: 20px;
+    color: #B98ACB;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #241329;
+    border-top: 1px solid #542447;
+}
+
+footer h5 {
+    color: #E6A4D1;
+    letter-spacing: 2px;
+}
+
+footer p,
+footer small {
+    color: #CDB9CD;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .home-section {
+        text-align: center;
+        padding-top: 130px;
+    }
+
+    .home-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile-container {
+        width: 220px;
+        height: 220px;
+        margin-top: 20px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .about-box {
+        padding: 22px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
+
+#experience .card-img-top {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 12px 12px 0 0;
+}
+
+#experience .custom-card {
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+#experience .custom-card:hover {
+    transform: translateY(-5px);
+}
